@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İyilik Asistanı ve İyilik Ağacı</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Canvas for the Simulation -->
+        <canvas id="simulationCanvas"></canvas>
+
+        <!-- UI Overlay -->
+        <div id="ui-overlay">
+            <header>
+                <h1>İyilik Asistanı</h1>
+                <div class="score-container">
+                    <span class="score-label">İyilik Enerjisi:</span>
+                    <span id="score-value">0</span>
+                </div>
+            </header>
+
+            <!-- Instructions -->
+            <div id="instructions" class="glass-panel">
+                <p>Yeni bir görev almak için <strong>Antigravity Robotu'na</strong> tıkla!</p>
+            </div>
+
+            <!-- Task Modal -->
+            <div id="task-modal" class="modal hidden">
+                <div class="modal-content glass-panel">
+                    <h2>Günün Görevi</h2>
+                    <p id="task-text">Yükleniyor...</p>
+                    <div class="modal-buttons">
+                        <button id="btn-complete" class="btn primary">Görevi Tamamladım!</button>
+                        <button id="btn-close" class="btn secondary">Daha Sonra</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Celebration Modal -->
+            <div id="celebration-modal" class="modal hidden">
+                <div class="modal-content glass-panel celebration">
+                    <h2>Harika!</h2>
+                    <p>İyilik Ağacı enerjinle büyüyor!</p>
+                    <button id="btn-continue" class="btn primary">Devam Et</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
